@@ -1,0 +1,6 @@
+{
+  "name": "Khám Phá Sa Pa",
+  "description": "Trang web giới thiệu thiên nhiên hùng vĩ, khí hậu sương mù, ẩm thực núi rừng, văn hóa thổ cẩm và bốn mùa hoa của Sa Pa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
